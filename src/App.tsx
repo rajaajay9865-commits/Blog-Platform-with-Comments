@@ -4,6 +4,7 @@ import Footer from './components/Footer';
 import Navbar from './components/Navbar';
 import ProtectedRoute from './components/ProtectedRoute';
 import { AuthProvider } from './context/AuthContext';
+import AboutPage from './pages/AboutPage';
 import AuthPage from './pages/AuthPage';
 import EditorPage from './pages/EditorPage';
 import GuidePage from './pages/GuidePage';
@@ -30,6 +31,7 @@ export default function App() {
           <main className="flex-1">
             <Routes>
               <Route path="/" element={<HomePage />} />
+              <Route path="/about" element={<AboutPage />} />
               <Route path="/post/:id" element={<PostDetailPage />} />
               <Route path="/guide" element={<GuidePage />} />
               <Route path="/login" element={<AuthPage mode="login" />} />

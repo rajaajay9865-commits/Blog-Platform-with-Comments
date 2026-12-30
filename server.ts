@@ -523,10 +523,36 @@ async function startServer() {
   // Frontend Serving (Vite middleware in dev, dist/ static in prod)
   // ------------------------------------------------------------------
   if (!IS_PROD) {
+    process.env.DISABLE_HMR = 'true';
     const vite = await createViteServer({
-      server: { middlewareMode: true },
+      server: {
+        middlewareMode: true,
+        hmr: false,
+        ws: false,
+        watch: null,
+      },
       appType: 'spa',
     });
+
+    // HMR is disabled in this environment; keep Vite's style/helper exports intact
+    // while skipping the WebSocket connection that would otherwise reject unhandled.
+    app.get('/@vite/client', async (_req: Request, res: Response, next: NextFunction) => {
+      try {
+        const result = await vite.transformRequest('/@vite/client');
+        if (!result?.code) {
+          next();
+          return;
+        }
+        const patched = result.code.replace(
+          'transport.connect(createHMRHandler(handleMessage));',
+          '/* HMR disabled */'
+        );
+        res.type('application/javascript').send(patched);
+      } catch (err) {
+        next(err);
+      }
+    });
+
     app.use(vite.middlewares);
   } else {
     const distDir = path.resolve(process.cwd(), 'dist');

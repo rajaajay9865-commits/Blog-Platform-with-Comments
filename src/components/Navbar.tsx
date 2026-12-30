@@ -37,6 +37,9 @@ export default function Navbar() {
           <NavLink to="/" end className={navLinkClass}>
             Journal
           </NavLink>
+          <NavLink to="/about" className={navLinkClass}>
+            About
+          </NavLink>
           <NavLink to="/my-posts" className={navLinkClass}>
             My Stories
           </NavLink>
@@ -86,6 +89,13 @@ export default function Navbar() {
             className="block py-2.5 text-sm font-medium text-[#11241A]"
           >
             Journal
+          </NavLink>
+          <NavLink
+            to="/about"
+            onClick={() => setMobileOpen(false)}
+            className="block py-2.5 text-sm font-medium text-[#11241A]"
+          >
+            About
           </NavLink>
           <NavLink
             to="/my-posts"

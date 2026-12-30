@@ -293,8 +293,74 @@ export default function HomePage() {
         )}
       </section>
 
-      {/* Soft Botanical Green Architecture Overview Band */}
+      {/* Editorial Topics Guide */}
       <section className="bg-mendel-soft border-t border-[#D3E3D7] py-16">
+        <div className="max-w-6xl mx-auto px-5 sm:px-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+            <div>
+              <h2 className="font-display text-3xl font-semibold text-[#11241A] tracking-tight">
+                What We Publish
+              </h2>
+              <p className="text-sm sm:text-base text-[#4A6355] mt-2 max-w-xl">
+                Five focused editorial tracks spanning full-stack web craft, natural observation,
+                and calm spatial design. Select any track to filter the archive.
+              </p>
+            </div>
+            <Link
+              to="/about"
+              className="text-sm font-medium text-[#15613B] hover:text-[#0F4B2D] transition-colors whitespace-nowrap"
+            >
+              Meet the editorial board &rarr;
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+            {[
+              {
+                name: 'Tutorial',
+                desc: 'Step-by-step MERN guides covering routing, Express APIs, auth, and deployment.',
+              },
+              {
+                name: 'Engineering',
+                desc: 'Deep dives on security middleware, Multer file pipelines, and schema hygiene.',
+              },
+              {
+                name: 'Botany',
+                desc: 'Scientific field notes connecting natural systems with structured data logs.',
+              },
+              {
+                name: 'Architecture',
+                desc: 'Studies of daylight, white plaster, and biophilic rooms built for focus.',
+              },
+              {
+                name: 'Design',
+                desc: 'Editorial typography, measured contrast, and clutter-free reading interfaces.',
+              },
+            ].map((topic) => (
+              <button
+                key={topic.name}
+                type="button"
+                onClick={() => {
+                  setCategory(topic.name);
+                  document.getElementById('journal-feed')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+                className="text-left bg-white border border-[#D3E3D7] rounded-2xl p-5 hover:border-[#9EBFA6] transition-colors flex flex-col justify-between"
+              >
+                <div>
+                  <h3 className="font-display text-lg font-semibold text-[#11241A]">
+                    {topic.name}
+                  </h3>
+                  <p className="text-xs text-[#4A6355] mt-2 leading-relaxed">{topic.desc}</p>
+                </div>
+                <span className="mt-4 text-xs font-medium text-[#15613B]">Browse essays</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Architecture Overview Band */}
+      <section className="bg-white border-t border-[#D3E3D7] py-16">
         <div className="max-w-6xl mx-auto px-5 sm:px-8">
           <div className="max-w-2xl mb-12">
             <h2 className="font-display text-3xl font-semibold text-[#11241A] tracking-tight">
@@ -307,7 +373,7 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="bg-white border border-[#D3E3D7] rounded-2xl p-7">
+            <div className="bg-[#F9FCFA] border border-[#D3E3D7] rounded-2xl p-7">
               <p className="font-display text-lg font-semibold text-[#11241A]">
                 01. Authentication &amp; Sessions
               </p>
@@ -316,7 +382,7 @@ export default function HomePage() {
                 reloads using HttpOnly cookies and Express session middleware.
               </p>
             </div>
-            <div className="bg-white border border-[#D3E3D7] rounded-2xl p-7">
+            <div className="bg-[#F9FCFA] border border-[#D3E3D7] rounded-2xl p-7">
               <p className="font-display text-lg font-semibold text-[#11241A]">
                 02. Full CRUD Publishing
               </p>
@@ -325,7 +391,7 @@ export default function HomePage() {
                 comments, instant likes, and category filtering via Axios.
               </p>
             </div>
-            <div className="bg-white border border-[#D3E3D7] rounded-2xl p-7">
+            <div className="bg-[#F9FCFA] border border-[#D3E3D7] rounded-2xl p-7">
               <p className="font-display text-lg font-semibold text-[#11241A]">
                 03. Multer Media Uploads
               </p>
@@ -341,14 +407,14 @@ export default function HomePage() {
               to="/guide"
               className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-[#15613B] rounded-lg hover:bg-[#0F4B2D] transition-colors"
             >
-              Read the full stack guide
+              Read API &amp; stack docs
               <FiArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
             <Link
-              to={user ? '/my-posts' : '/register'}
+              to="/about"
               className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-[#11241A] bg-white border border-[#C6DACA] rounded-lg hover:bg-[#F2F7F3] transition-colors"
             >
-              {user ? 'Manage my stories' : 'Create an author account'}
+              About Mendel Journal
             </Link>
           </div>
         </div>
