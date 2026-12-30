@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #FFFFFF;
+  --color-sage-wash: #F2F7F3;
+  --color-sage-band: #E8F2EA;
+  --color-sage-line: #D3E3D7;
+  --color-forest-ink: #11241A;
+  --color-moss-muted: #4A6355;
+  --color-moss-subtle: #647C6E;
+  --color-emerald-brand: #15613B;
+  --color-emerald-hover: #0F4B2D;
+  --color-emerald-soft: #DCECE0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-forest-ink);
+    background-color: var(--color-canvas);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, textarea, select {
+    outline-color: var(--color-emerald-brand);
+  }
+}
+
+/* Soft botanical white-to-sage surface blend requested for the editorial theme */
+.bg-mendel-hero {
+  background:
+    radial-gradient(ellipse 80% 70% at 88% 18%, rgba(203, 230, 210, 0.55), transparent 62%),
+    radial-gradient(ellipse 60% 60% at 10% 85%, rgba(226, 241, 229, 0.65), transparent 65%),
+    linear-gradient(180deg, #FFFFFF 0%, #F4F9F5 100%);
+}
+
+.bg-mendel-soft {
+  background:
+    radial-gradient(ellipse 70% 80% at 15% 20%, rgba(206, 232, 212, 0.4), transparent 65%),
+    linear-gradient(180deg, #EFF6F0 0%, #F7FBF8 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

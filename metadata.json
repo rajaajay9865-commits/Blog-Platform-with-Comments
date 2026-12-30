@@ -1,0 +1,6 @@
+{
+  "name": "Mendel Journal",
+  "description": "A full-stack MERN blog platform for science, engineering, and creative writing featuring JWT authentication, CRUD publishing, and server-side image uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

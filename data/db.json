@@ -1,0 +1,138 @@
+{
+  "users": [],
+  "posts": [
+    {
+      "id": "post-mern-architecture",
+      "title": "Building a Full-Stack Blog with the MERN Architecture",
+      "slug": "building-a-full-stack-blog-with-the-mern-architecture",
+      "category": "Tutorial",
+      "excerpt": "How MongoDB, Express, React, and Node.js unify around a single language to power clean publishing workflows from database schema to browser canvas.",
+      "content": "## Why one language across the stack matters\n\nModern publishing platforms demand rapid iteration across data modeling, REST endpoints, authentication, and rich client interfaces. The MERN stack—MongoDB, Express.js, React, and Node.js—keeps every layer inside JavaScript and TypeScript, reducing friction when passing structured JSON documents from storage to the browser.\n\nIn Mendel Journal, Mongoose defines strict schemas for authors, essays, and threaded comments. Those same shapes travel cleanly over HTTP through Axios interceptors to React components routed with react-router-dom.\n\n## Connecting the client and Express server\n\nA clean separation of concerns begins at the API boundary. Every mutation—registering an account, creating an essay, uploading a cover photograph, or toggling a like—passes through Express middleware that validates input types and verifies caller identity before touching persistence.\n\nOn the frontend, Axios handles request headers, multipart form uploads for images, and centralized error parsing so individual views stay calm, legible, and focused on reading and writing.\n\n## Authentication that stays out of the way\n\nSigning up hashes passwords with bcrypt using a per-user salt, never storing plaintext credentials. Once authenticated, the server issues a signed JSON Web Token paired with an HttpOnly cookie and Express session state. Protected routes verify ownership before permitting edits or deletions, keeping every author's drafts strictly their own.\n\n## Looking ahead\n\nOnce your core CRUD loop works end-to-end, adding server-side image storage with Multer and editorial polish turns a bare API exercise into a durable journal ready for real readers.",
+      "coverImage": "/src/assets/images/post_mern_workspace_1798640458093.jpg",
+      "authorId": "archive-maya",
+      "authorName": "Dr. Maya Subramanian",
+      "authorBio": "Systems engineer and technical editor documenting pragmatic full-stack web architecture.",
+      "authorAvatar": "",
+      "readTimeMinutes": 4,
+      "likes": [
+        "reader-1",
+        "reader-2",
+        "reader-3",
+        "reader-4"
+      ],
+      "comments": [
+        {
+          "id": "comment-seed-1",
+          "authorId": "archive-arjun",
+          "authorName": "Arjun Krishnan",
+          "text": "The breakdown of keeping schemas aligned between Mongoose and the React client makes the data flow immediately clear.",
+          "createdAt": "2026-12-28T14:24:28.897Z"
+        }
+      ],
+      "isArchivedSeed": true,
+      "createdAt": "2026-12-29T14:24:28.897Z",
+      "updatedAt": "2026-12-29T14:24:28.897Z"
+    },
+    {
+      "id": "post-biophilic-spaces",
+      "title": "Daylight, White Plaster, and Quiet Rooms for Deep Work",
+      "slug": "daylight-white-plaster-and-quiet-rooms-for-deep-work",
+      "category": "Architecture",
+      "excerpt": "Lessons from botanical pavilions and courtyard libraries on designing calm digital and physical spaces that reduce visual fatigue.",
+      "content": "## Rooms that let attention settle\n\nWalk into a sunlit conservatory pavilion and notice what disappears first: visual noise. Smooth white walls reflect daylight softly across timber tables, while living green foliage anchors the eye without demanding effort. The result is an environment where reading feels unhurried.\n\nSoftware interfaces benefit from the exact same restraint. By pairing generous white canvas space with measured botanical green accents, readers scan titles, photographs, and prose naturally rather than fighting competing banners and borders.\n\n## Surface contrast over ornament\n\nArchitects rarely paint loud outlines around every doorway. Instead, subtle shifts in surface tone, hairline shadow joints, and balanced proportions guide movement cleanly from courtyard to reading room.\n\nIn web typography, limiting palettes to crisp white, whisper-soft sage surfaces, and deep forest ink achieves hierarchy effortlessly while maintaining strong legibility for long-form essays.\n\n## Designing for endurance\n\nWhether drafting an article or reviewing research notes, the best workspaces disappear behind the work itself. Quiet proportions, predictable navigation, and airy spacing reward readers who linger past the first paragraph.",
+      "coverImage": "/src/assets/images/post_green_architecture_1798640458236.jpg",
+      "authorId": "archive-clara",
+      "authorName": "Clara Lindqvist",
+      "authorBio": "Architectural writer studying daylight, biophilic libraries, and spatial clarity.",
+      "authorAvatar": "",
+      "readTimeMinutes": 3,
+      "likes": [
+        "reader-1",
+        "reader-5",
+        "reader-6"
+      ],
+      "comments": [],
+      "isArchivedSeed": true,
+      "createdAt": "2026-12-27T14:24:28.897Z",
+      "updatedAt": "2026-12-27T14:24:28.897Z"
+    },
+    {
+      "id": "post-mendel-field-notes",
+      "title": "Patterns of Inheritance: From Monastery Gardens to Data Graphs",
+      "slug": "patterns-of-inheritance-from-monastery-gardens-to-data-graphs",
+      "category": "Botany",
+      "excerpt": "Revisiting Gregor Mendel’s patient record-keeping and why structured observation still underpins modern scientific software.",
+      "content": "## Disciplined logs unlock unexpected structure\n\nBetween 1856 and 1863, Gregor Mendel tended thousands of pea plants in a quiet abbey garden, recording traits across successive generations with remarkable consistency. Long before digital spreadsheets existed, his careful taxonomy revealed simple mathematical ratios hidden inside living variation.\n\nThat discipline resonates deeply with modern engineering. Clean document schemas, predictable field names, and consistent timestamps turn scattered observations into searchable archives anyone can explore years later.\n\n## Treating drafts like living specimens\n\nEvery essay begins as a rough hypothesis. Writing in plain, structured sections—capturing context, method, and evidence—allows ideas to branch without collapsing under disorganization.\n\n## Why clarity compounds\n\nWhether modeling botanical pedigrees or relational blog comments, thoughtful structure pays dividends every time a new collaborator opens the notebook. Simple rules, faithfully recorded, remain the backbone of durable knowledge.",
+      "coverImage": "/src/assets/images/post_botanical_lab_1798640456855.jpg",
+      "authorId": "archive-arjun",
+      "authorName": "Arjun Krishnan",
+      "authorBio": "Computational botanist and open-science archivist.",
+      "authorAvatar": "",
+      "readTimeMinutes": 3,
+      "likes": [
+        "reader-2",
+        "reader-3",
+        "reader-7",
+        "reader-8",
+        "reader-9"
+      ],
+      "comments": [
+        {
+          "id": "comment-seed-2",
+          "authorId": "archive-maya",
+          "authorName": "Dr. Maya Subramanian",
+          "text": "Connecting Mendel’s experimental notebooks to schema design is a wonderful framing.",
+          "createdAt": "2026-12-26T14:24:28.897Z"
+        }
+      ],
+      "isArchivedSeed": true,
+      "createdAt": "2026-12-25T14:24:28.897Z",
+      "updatedAt": "2026-12-25T14:24:28.897Z"
+    },
+    {
+      "id": "post-multer-uploads",
+      "title": "Handling Cover Images Safely with Express and Multer",
+      "slug": "handling-cover-images-safely-with-express-and-multer",
+      "category": "Engineering",
+      "excerpt": "A practical walkthrough of multipart form uploads, MIME allowlisting, random filenames, and clean static delivery on Node.js servers.",
+      "content": "## Moving beyond JSON payloads\n\nText-only publishing flows cleanly through standard JSON requests, yet modern journals depend on photographs and diagrams. Handling binary image uploads alongside article titles and excerpts requires multipart form parsing—and Multer remains the clearest middleware for Express.\n\n## Validating before storing\n\nNever trust a filename sent from a browser. A resilient upload pipeline verifies MIME types strictly against an explicit allowlist (JPEG, PNG, WebP, and GIF), caps file size cleanly at 5 MB, and generates unpredictable UUID-based filenames on disk.\n\n## Serving and cleaning up media\n\nOnce persisted in a dedicated uploads directory, Express serves images directly to React cards and article headers. Equally important is cleanup: when an author replaces a cover photo or deletes an essay, the server verifies the resolved path sits safely inside the uploads folder before removing the old file.\n\n## Pairing preview with speed\n\nOn the client side, FileReader generates an instant local preview the moment an author selects a photograph, keeping the writing flow immediate before the multipart Axios request even leaves the browser.",
+      "coverImage": "/src/assets/images/hero_botanical_desk_1798640455709.jpg",
+      "authorId": "archive-elena",
+      "authorName": "Elena Rostova",
+      "authorBio": "Backend engineer specializing in Node.js APIs, security, and media pipelines.",
+      "authorAvatar": "",
+      "readTimeMinutes": 4,
+      "likes": [
+        "reader-1",
+        "reader-4",
+        "reader-6"
+      ],
+      "comments": [],
+      "isArchivedSeed": true,
+      "createdAt": "2026-12-23T14:24:28.897Z",
+      "updatedAt": "2026-12-23T14:24:28.897Z"
+    },
+    {
+      "id": "post-editorial-glasshouse",
+      "title": "Editorial Typography Under the Conservatory Dome",
+      "slug": "editorial-typography-under-the-conservatory-dome",
+      "category": "Design",
+      "excerpt": "Pairing classical editorial serifs with crisp geometric sans-serifs to bring monograph warmth to technical writing.",
+      "content": "## Balance between warmth and precision\n\nTechnical blogs often default to cold monospace walls that tire the eyes after two paragraphs. Pairing an expressive serif display face like Fraunces for essay headlines with a clean geometric sans-serif like Plus Jakarta Sans for body prose creates immediate contrast and rhythm.\n\n## Keeping metadata quiet\n\nCategories, publication dates, and reading times help readers decide where to begin, yet they should never shout louder than the headline itself. Rendering metadata as quiet inline text separated by delicate dots keeps cards airy and scannable.\n\n## Line length and generous leading\n\nLong-form writing reads most comfortably between 65 and 72 characters per line with generous vertical breathing room. When typography handles the hierarchy gracefully, decorative badges and heavy borders become entirely unnecessary.",
+      "coverImage": "/src/assets/images/post_forest_canopy_1798640458961.jpg",
+      "authorId": "archive-clara",
+      "authorName": "Clara Lindqvist",
+      "authorBio": "Architectural writer studying daylight, biophilic libraries, and spatial clarity.",
+      "authorAvatar": "",
+      "readTimeMinutes": 3,
+      "likes": [
+        "reader-3",
+        "reader-8"
+      ],
+      "comments": [],
+      "isArchivedSeed": true,
+      "createdAt": "2026-12-21T14:24:28.897Z",
+      "updatedAt": "2026-12-21T14:24:28.897Z"
+    }
+  ]
+}
